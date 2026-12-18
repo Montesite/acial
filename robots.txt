@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aciallapa.com.br/sitemap.xml
