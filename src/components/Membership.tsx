@@ -74,7 +74,7 @@ const Membership = () => {
               ))}
             </div>
             
-            <a href="https://wa.me/5541362210222" target="_blank" rel="noopener noreferrer" className="btn-primary inline-flex items-center">
+            <a href="https://wa.me/554136221022" target="_blank" rel="noopener noreferrer" className="btn-primary inline-flex items-center">
               <span>Quero me associar</span>
             </a>
           </div>

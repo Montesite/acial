@@ -28,7 +28,7 @@ const WhatsAppButton = () => {
 
   return (
     <a
-      href="https://wa.me/5541362210222"
+      href="https://wa.me/554136221022"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Entre em contato pelo WhatsApp"
